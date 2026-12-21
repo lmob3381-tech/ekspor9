@@ -117,7 +117,7 @@ jobs:
               now = time.time()
               if not force and payload == last_payload:
                   return
-              if not force and (now - last_upload) < 2.5:
+              if not force and (now - last_upload) < 8.0:
                   return
               with open(prog_file, "w", encoding="utf-8") as f:
                   json.dump(payload, f)
