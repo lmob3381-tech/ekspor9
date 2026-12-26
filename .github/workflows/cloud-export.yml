@@ -79,6 +79,7 @@ jobs:
           else
             gh release download cloud-jobs -R "$GITHUB_REPOSITORY" -p "$ASSET" -O cloud/job.absproj --clobber
           fi
+          test -s cloud/job.absproj
           ls -lh cloud/job.absproj
       - name: Describe the job
         run: |
